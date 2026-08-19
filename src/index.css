@@ -1,0 +1,36 @@
+:root {
+  color-scheme: dark;
+  --bg: #10141a;
+  --surface: #171d26;
+  --surface-raised: #1e2530;
+  --border: #2a3240;
+  --text: #e7ebf1;
+  --text-muted: #8a95a6;
+  --accent: #4fd1c5;
+  --accent-soft: #1f3a38;
+  --warn: #f0a860;
+  --error: #e2645a;
+  --success: #57c278;
+
+  font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+}
+
+button {
+  font-family: inherit;
+}
